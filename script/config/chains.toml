@@ -50,25 +50,25 @@ leverages = [1000, 500, 100]
 enabled = [1000, 500, 100]
 pool_funding = 10_000_000_000
 
-# The Robinhood testnet. One deployer key holds the admin, upgrader, operator and guardian roles: a test network, with
-# no timelock (ARCHITECTURE §4.2). The relayer keys are the backend's two openers and two settlers, one role per key;
-# they replaced the deployment's own test keys on 2026-11-27 (deployments/README.md).
+# The Robinhood testnet. One key holds the admin, upgrader, operator and guardian roles: a test network, with no
+# timelock (ARCHITECTURE §4.2). The relayer keys are the backend's two openers and two settlers, one role per key.
+# Account changes are listed in deployments/README.md.
 # BTC at 1000x, 500x and 100x, all switched on; the breaker at $1,000 an hour, as in the tests; $10,000 of mock USDG
 # in the pool.
 [46630]
 name = "Robinhood testnet"
 deployer = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
-admin = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
+admin = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
 admin_transfer_delay = 3600
-upgrader = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
-operator = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
-guardian = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
-openers = ["0x0B60B48f61447145A82BAe418752583E8Ff39f66", "0xb5557f7dDEf40084736E1d6ADd6AdBcfd2542371"]
-settlers = ["0x2406C2041E81bF230400e35F969aB67A7B861189", "0x4F72be39E1E593A92a58465f3B55afcf1DCF992F"]
+upgrader = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
+operator = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
+guardian = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
+openers = ["0xe05d8CcBed0d29289f3115a2D19543086c3a6B90", "0x903995c25347EF35BFc772e43DB66c9831b75061"]
+settlers = ["0xBbc6AAAcDd31fb8Fb79f70D7D7BcE67f649345fa", "0x040383F09403420c46F4d9fcE95604a5396E08f2"]
 token = "0x0000000000000000000000000000000000000000"
 pool_floor = 500_000_000
-fee_recipient = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
-rewards_recipient = "0x007bc08EEEfbC5F507f9C97401B07445b949DA7C"
+fee_recipient = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
+rewards_recipient = "0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8"
 refund_delay_secs = 86_400
 breaker_max_net_profit = 1_000_000_000
 breaker_window_secs = 3600
