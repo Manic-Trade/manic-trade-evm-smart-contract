@@ -71,6 +71,16 @@ this deployment again now needs a temporary grant to a test key.
 | Settler revoked (test key) | `0xC479AA8d7132CdbC1C9278FAFdd54dFBF01f740C` | [`0xf12ecd77…`](https://explorer.testnet.chain.robinhood.com/tx/0xf12ecd77ed3474fff40d7d3cca1a06bfcb1ab87e9e80b0c40dd0f7301d895682) |
 | Settler revoked (test key) | `0x703625616852869Fa51d9Ead8074BB8dFc161f6d` | [`0x9d9f593c…`](https://explorer.testnet.chain.robinhood.com/tx/0x9d9f593c8720dc8c8a735dbeded3fa71beab2242ba78d11d340d94f993d92482) |
 
+**Accounts updated on 2026-12-02:**
+
+| Account | From | To |
+|---|---|---|
+| Opener | `0x0B60B48f61447145A82BAe418752583E8Ff39f66` | `0xe05d8CcBed0d29289f3115a2D19543086c3a6B90` |
+| Opener | `0xb5557f7dDEf40084736E1d6ADd6AdBcfd2542371` | `0x903995c25347EF35BFc772e43DB66c9831b75061` |
+| Settler | `0x2406C2041E81bF230400e35F969aB67A7B861189` | `0xBbc6AAAcDd31fb8Fb79f70D7D7BcE67f649345fa` |
+| Settler | `0x4F72be39E1E593A92a58465f3B55afcf1DCF992F` | `0x040383F09403420c46F4d9fcE95604a5396E08f2` |
+| Admin, upgrader, operator, guardian, fee and rewards recipients, test USDG admin | `0x007bc08EEEfbC5F507f9C97401B07445b949DA7C` | `0x909A040d368D37B65BbF2D376fC6Fc8c5fdA3df8` |
+
 **Test USDG:** the testnet has no USDG, so there the scripts deploy a mock with USDG's behaviour
 (`script/DeployMockUsdg.s.sol`): 6 decimals, and the same EIP-712 domain ("Global Dollar", version 1) for permits and
-EIP-3009 authorisations. Only its admin, the deployer, can mint it.
+EIP-3009 authorisations. Only its admin can mint it.

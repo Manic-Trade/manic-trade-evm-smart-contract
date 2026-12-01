@@ -46,13 +46,13 @@ library MarketSettings {
         revert("MarketSettings: no tested settings at this leverage");
     }
 
-    /// @dev The launch config at 1000x: stakes of $1 to $50, floors 1.1x to 1.5x, caps 1.5x to 4x, a 6% early-sell
+    /// @dev The launch config at 1000x: stakes of $1 to $50, floors 1.05x to 1.5x, caps 1.5x to 4x, a 6% early-sell
     ///      fee cap, 5-second price age and clock skew, sales until 2 seconds before the end, durations of 1 to 5
     ///      minutes with lines ±25% around each duration's reference line, no owed limit, and the open gate at 100%.
     function _launch() private pure returns (ConfigParams memory c) {
         c.entryMaxAgeSecs = 5;
         c.clockSkewSecs = 5;
-        (c.floorMinBps, c.floorMaxBps, c.capMinBps, c.capMaxBps) = (11_000, 15_000, 15_000, 40_000);
+        (c.floorMinBps, c.floorMaxBps, c.capMinBps, c.capMaxBps) = (10_500, 15_000, 15_000, 40_000);
         c.maxSellFeeBps = 600;
         c.sellMinDelaySecs = 0;
         c.sellCutoffSecs = 2;

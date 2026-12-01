@@ -242,14 +242,14 @@ contract ConfigLib_Unit_Test is Test {
         assertEq(_openError(t), IManicFlashOptionErrors.InvalidLeverageParams.selector, "five minutes' theta");
     }
 
-    /// @dev The floor must be within the market's floors, 1.1x to 1.5x.
+    /// @dev The floor must be within the market's floors, 1.05x to 1.5x.
     function test_ValidateOpenFloorBounds() public view {
         Terms memory t = _base();
-        t.floorBps = 11_000;
+        t.floorBps = 10_500;
         assertEq(_openError(t), bytes4(0), "the lowest floor");
         t.floorBps = 15_000;
         assertEq(_openError(t), bytes4(0), "the highest floor");
-        t.floorBps = 10_999;
+        t.floorBps = 10_499;
         assertEq(_openError(t), IManicFlashOptionErrors.InvalidLeverageParams.selector, "below");
         t.floorBps = 15_001;
         assertEq(_openError(t), IManicFlashOptionErrors.InvalidLeverageParams.selector, "above");

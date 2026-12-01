@@ -44,7 +44,7 @@ library Examples {
     function launchConfig() internal pure returns (ConfigParams memory c) {
         c.minStake = 1_000_000;
         c.maxStake = 50_000_000;
-        c.floorMinBps = 11_000;
+        c.floorMinBps = 10_500;
         c.floorMaxBps = 15_000;
         c.capMinBps = 15_000;
         c.capMaxBps = 40_000;
