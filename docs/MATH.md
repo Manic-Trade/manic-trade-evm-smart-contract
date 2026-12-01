@@ -642,8 +642,8 @@ Checked by `test/unit/LeverageMathLeverage.t.sol` and `test/unit/ConfigLib.t.sol
 
 ### Example 8: a market's settings
 
-Checked by `test/unit/ConfigLib.t.sol`. The tests' example market at 1000x has stakes of $1 to $50, floors of 1.1x to
-1.5x, caps of 1.5x to 4x, a 6% early-sell fee cap, a 5-second price age, a 5-second clock skew, a sell window from the
+Checked by `test/unit/ConfigLib.t.sol`. The tests' example market at 1000x has stakes of $1 to $50, floors of 1.05x
+to 1.5x, caps of 1.5x to 4x, a 6% early-sell fee cap, a 5-second price age, a 5-second clock skew, a sell window from the
 start to 2 seconds before the end, and the open gate at 100%. Its five θ ranges are ±25% around a line, from
 `floor(θ × 3 / 4)` to `floor(θ × 5 / 4)`:
 
